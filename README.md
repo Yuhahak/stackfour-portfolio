@@ -7,8 +7,10 @@
 |---|---|
 | 엔진 | Unity 6 (6000.0.63f1) |
 | 플랫폼 | Apps in Toss (WebGL), 모바일 세로 화면 |
-| 기간 | (입력) |
-| 역할 | Unity 클라이언트 개발 |
+| 기간 | 26.03 ~ 26.05 |
+| 역할 | Unity 클라이언트 개발, 1인 개발 |
+| 플레이 영상 | https://youtube.com/shorts/kQLQKORK-bI?si=YppUiSxyIS2AzkJV |
+| 플레이 주소 | https://gamemoca.com/StackFour |
 
 ## 스크립트 허브
 
