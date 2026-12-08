@@ -12,50 +12,14 @@
 
 ## 스크립트 허브
 
-파일 이름을 누르면 해당 스크립트로 이동합니다.
+폴더를 누르면 해당 영역의 스크립트 목록으로 이동합니다. 아래에서 다루는 핵심 파일은 설명 문단에 따로 연결해 두었습니다.
 
-### Puzzle — 보드 규칙·스테이지 진행·레벨 데이터
-- [`Board.cs`](Scripts/Puzzle/Board.cs)
-- [`GameManager.cs`](Scripts/Puzzle/GameManager.cs)
-- [`LevelData.cs`](Scripts/Puzzle/LevelData.cs)
-- [`LevelLoader.cs`](Scripts/Puzzle/LevelLoader.cs)
-- [`LevelProgressionDesign.cs`](Scripts/Puzzle/LevelProgressionDesign.cs)
-- [`SpecialBlockConfig.cs`](Scripts/Puzzle/SpecialBlockConfig.cs)
-- [`ItemBlockConfig.cs`](Scripts/Puzzle/ItemBlockConfig.cs)
-
-### Tutorial — 데이터 기반 튜토리얼
-- [`TutorialDirector.cs`](Scripts/Tutorial/TutorialDirector.cs)
-- [`TutorialSequenceDef.cs`](Scripts/Tutorial/TutorialSequenceDef.cs)
-- [`TutorialBeatDef.cs`](Scripts/Tutorial/TutorialBeatDef.cs)
-- [`TutorialBeatPhase.cs`](Scripts/Tutorial/TutorialBeatPhase.cs)
-- [`TutorialGate.cs`](Scripts/Tutorial/TutorialGate.cs)
-- [`TutorialEvents.cs`](Scripts/Tutorial/TutorialEvents.cs)
-- [`TutorialEventIds.cs`](Scripts/Tutorial/TutorialEventIds.cs)
-- [`TutorialActionIds.cs`](Scripts/Tutorial/TutorialActionIds.cs)
-- [`TutorialHighlightRegistry.cs`](Scripts/Tutorial/TutorialHighlightRegistry.cs)
-- [`TutorialHighlightTarget.cs`](Scripts/Tutorial/TutorialHighlightTarget.cs)
-- [`TutorialProgress.cs`](Scripts/Tutorial/TutorialProgress.cs)
-- [`TutorialSequenceBlockFtueBuilder.cs`](Scripts/Tutorial/TutorialSequenceBlockFtueBuilder.cs)
-- [`TutorialSequenceMainFtueBuilder.cs`](Scripts/Tutorial/TutorialSequenceMainFtueBuilder.cs)
-
-### Village — 마을 경영
-- [`VillageEconomy.cs`](Scripts/Village/VillageEconomy.cs)
-- [`VillageEconomyConfig.cs`](Scripts/Village/VillageEconomyConfig.cs)
-- [`VillageEconomyPriceId.cs`](Scripts/Village/VillageEconomyPriceId.cs)
-- [`VillageProductionRuntime.cs`](Scripts/Village/VillageProductionRuntime.cs)
-- [`VillageSlotOccupancy.cs`](Scripts/Village/VillageSlotOccupancy.cs)
-- [`VillageHungerSystem.cs`](Scripts/Village/VillageHungerSystem.cs)
-- [`AuxUnlockEvaluator.cs`](Scripts/Village/AuxUnlockEvaluator.cs)
-- [`VillageCitizenAgent.cs`](Scripts/Village/VillageCitizenAgent.cs)
-- [`VillageSaveSystem.cs`](Scripts/Village/VillageSaveSystem.cs)
-- [`VillageSaveData.cs`](Scripts/Village/VillageSaveData.cs)
-
-### Editor — 레벨·경제 툴
-- [`LevelEditorWindow.cs`](Scripts/Editor/LevelEditorWindow.cs)
-- [`ChapterLevelRules.cs`](Scripts/Editor/ChapterLevelRules.cs)
-- [`ChapterLevelInitialGrid.cs`](Scripts/Editor/ChapterLevelInitialGrid.cs)
-- [`ChapterLevelPipelineWindow.cs`](Scripts/Editor/ChapterLevelPipelineWindow.cs)
-- [`VillageEconomyCsvImporter.cs`](Scripts/Editor/VillageEconomyCsvImporter.cs)
+| 폴더 | 내용 |
+|---|---|
+| [`Scripts/Puzzle/`](Scripts/Puzzle/) | 보드 규칙, 스테이지 진행·클리어 판정, 레벨 데이터 로드 |
+| [`Scripts/Tutorial/`](Scripts/Tutorial/) | 데이터 기반 튜토리얼 (Beat 시퀀스, 입력 게이트, 이벤트 버스) |
+| [`Scripts/Village/`](Scripts/Village/) | 마을 경영 (비용, 생산, 배고픔, 해금, 세이브, 시민 이동) |
+| [`Scripts/Editor/`](Scripts/Editor/) | 레벨 에디터, 챕터 레벨 규칙·초기 보드 생성, 경제 CSV 임포터 |
 
 ## 퍼즐 규칙 ([`Board`](Scripts/Puzzle/Board.cs), [`GameManager`](Scripts/Puzzle/GameManager.cs))
 
